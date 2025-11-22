@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions | SIWS College</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f7f9fc;
+      color: #003366;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #004080, #0066cc);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 6rem;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+    h2::after {
+      content: '';
+      display: block;
+      height: 4px;
+      width: 50px;
+      background-color: #004080;
+      margin-top: 6px;
+      border-radius: 2px;
+    }
+    
+    /* Flowchart */
+    .flowchart {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .step-number {
+      width: 40px;
+      height: 40px;
+      background-color: #004080;
+      color: white;
+      font-weight: 600;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-description {
+      background: #69b3e4;
+      padding: 25px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      flex: 1;
+      font-size: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+    .step-description:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Responsive */
+    @media(max-width: 600px) {
+      .step {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .step-number {
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Admissions 2025</h1>
+    <p>Join SIWS College and start your journey towards excellence!</p>
+  </section>
+
+  <!-- Admission Flowchart Section -->
+  <section>
+    <h2>Admission Process</h2>
+    <div class="flowchart">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-description">Pre-Admission Application Form</div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-description">Merit List (as per University Schedule)</div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-description">University Enrollment Form Filling</div>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div class="step-description">Academic Bank of Credit ID/APAAR ID Generation</div>
+      </div>
+      <div class="step">
+        <div class="step-number">5</div>
+        <div class="step-description">
+          College Admission Form Filling and Document Uploading (and Video Link)
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">6</div>
+        <div class="step-description">
+          Physical Document Verification + Anti-Ragging Form Filling
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">7</div>
+        <div class="step-description">Online Fee Payment</div>
+      </div>
+      <div class="step">
+        <div class="step-number">8</div>
+        <div class="step-description">Fee Receipt Generation</div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

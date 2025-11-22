@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | My College</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f7f9fc;
+      color: #003366;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #004080, #0066cc);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    /* Contact Page */
+    .contact-page {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    .contact-page h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      position: relative;
+      display: inline-block;
+    }
+    .contact-page h2::after {
+      content: '';
+      display: block;
+      height: 4px;
+      width: 60px;
+      background-color: #004080;
+      margin-top: 6px;
+      border-radius: 2px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact-info, .contact-form {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+
+    /* Side by side on larger screens */
+    @media(min-width: 768px) {
+      .contact-info, .contact-form {
+        display: inline-block;
+        vertical-align: top;
+        width: 48%;
+      }
+      .contact-info {
+        margin-right: 4%;
+      }
+    }
+
+    .contact-info p {
+      margin: 15px 0;
+      font-weight: 500;
+    }
+
+    .contact-form label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: 600;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    .contact-form button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: #004080;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    .contact-form button:hover {
+      background-color: #0066cc;
+    }
+
+    /* Footer */
+    .footer {
+      background: #003366;
+      color: white;
+      padding: 30px 20px;
+    }
+    .footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 5px;
+      transition: 0.3s ease;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .footer-section {
+      margin-bottom: 20px;
+    }
+    .footer-section h3 {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Contact SIWS College</h1>
+    <p>We’re here to answer your questions and help you get started.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-page">
+    <h2>Get in Touch</h2>
+    <div class="contact-info">
+      <p><strong>Address:</strong> S.I.W.S. College, Plot No. 337, Sewree Wadala Estate, Major R. Parameshwaran Marg, Mumbai – 400 031</p>
+      <p><strong>Email:</strong> siws@siwscollege.edu.in</p>
+      <p><strong>Phone:</strong> 022-2418 0390</p>
+    </div>
+    <div class="contact-form">
+      <form action="#" method="post">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+      <div class="footer-section social">
+        <h3>Follow Us</h3>
+        <p>
+          <a href="https://www.facebook.com/SiwsCollegeWadala/">Facebook</a> |
+          <a href="https://in.linkedin.com/company/siws-college">Linkedin</a> |
+          <a href="https://www.youtube.com/@SIWSCollegesOfficial">Youtube</a> |
+          <a href="https://www.instagram.com/accounts/login/?next=%2Fsiwscollegesofficial%2F&source=omni_redirect">Instagram</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

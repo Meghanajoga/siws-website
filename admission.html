@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Form - SIWS College</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f6fb;
+      margin: 0;
+      padding: 0;
+    }
+
+    .form-container {
+      max-width: 950px;
+      margin: 60px auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #004080;
+      font-size: 70px;
+      font-family:'Times New Roman', Times, serif;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      height: 55px;
+      font-weight: bold;
+      font-size: 30px;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+      color: #333;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1.8rem;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 150px;
+      font-size: 30px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .submit-btn {
+      display: block;
+      width: 100%;
+      height: 100px;
+      padding: 14px;
+      font-size: 35px;
+      background: #fbbc04;
+      color: #004080;
+      font-weight: bold;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background: #e6a800;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+  <h2>Admission Form</h2>
+  <form action="submit.php" method="POST"><br><br>
+
+    <!-- Student Details -->
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <!-- Parent / Guardian Details -->
+    <label for="parent-name">Parent / Guardian Name</label>
+    <input type="text" id="parent-name" name="parent_name" placeholder="Enter parent/guardian name" required>
+
+    <label for="parent-contact">Parent / Guardian Contact</label>
+    <input type="tel" id="parent-contact" name="parent_contact" placeholder="Enter parent/guardian contact" required>
+
+    <!-- Program Type and Courses -->
+    <label for="program-type">Select Program Type</label>
+    <select id="program-type" name="program_type" required>
+      <option value="">-- Select --</option>
+      <option value="UG">Undergraduate</option>
+      <option value="PG">Postgraduate</option>
+    </select>
+
+    <label for="course">Select Course</label>
+    <select id="course" name="course" required>
+      <option value="">-- Select Course --</option>
+    </select>
+
+    <!-- Address -->
+    <label for="address">Address</label>
+    <textarea id="address" name="address" placeholder="Enter your full address" required></textarea>
+
+    <!-- Submit Button -->
+    <button type="submit" class="submit-btn">Submit Application</button>
+  </form>
+</div>
+
+<script>
+  const programType = document.getElementById('program-type');
+  const courseSelect = document.getElementById('course');
+
+  const courses = {
+    UG: [
+      "B.Sc. Information Technology",
+      "B.Sc. Data Science",
+      "B.Sc. Artificial Intelligence",
+      "B.Sc. Microbiology",
+      "B.Sc. Chemistry",
+      "B.Sc. Physics",
+      "B.Com",
+      "B.Com. Financial Management",
+      "B.Com. Banking and Insurance",
+      "B.Com. Accounting and Finance",
+      "BMS"
+    ],
+    PG: [
+      "M.Sc. Computer Science",
+      "M.Sc. Information Technology",
+      "M.Sc. Microbiology",
+      "M.Sc. Chemistry",
+      "M.Com",
+      "M.Com. Business Management",
+      "M.Com. Advanced Accountancy"
+    ]
+  };
+
+  programType.addEventListener('change', function() {
+    const selected = this.value;
+    courseSelect.innerHTML = '<option value="">-- Select Course --</option>';
+
+    if(courses[selected]) {
+      courses[selected].forEach(course => {
+        const option = document.createElement('option');
+        option.value = course;
+        option.textContent = course;
+        courseSelect.appendChild(option);
+      });
+    }
+  });
+</script>
+
+
+</body>
+</html>

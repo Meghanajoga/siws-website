@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Management | SIWS College</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f7f9fc;
+      color: #003366;
+      line-height: 1.6;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #004080, #0066cc);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #004080;
+      text-align: center;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background-color: #004080;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    /* Photo Grid */
+    .photo-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .photo-card {
+      text-align: center;
+      flex: 1 1 250px;
+    }
+
+    .photo-card img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .photo-card img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .photo-card h3 {
+      margin-top: 10px;
+      color: #004080;
+      font-size: 1.1rem;
+    }
+
+    @media(max-width: 600px) {
+      .photo-card img {
+        width: 150px;
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Management Team</h1>
+    <p>Meet The Individuals Who Are Responsible For Our Success</p>
+  </section>
+
+  <!-- Founder Section -->
+  <section>
+    <h2>Our Founder</h2>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="images/ss1.png" alt="Founder 1">
+        <h3>Shri. N.V.Sarma</h3>
+      </div>
+      <div class="photo-card">
+        <img src="images/ss2.png" alt="Founder 2">
+        <h3>Shri. N.R. Swamy</h3>
+      </div>
+      <div class="photo-card">
+        <img src="images/ss3.png" alt="Founder 3">
+        <h3>Shri N.S.Iyengar</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chairperson Section -->
+  <section>
+    <h2>Chairperson's Desk</h2>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="images/ss4.png" alt="Chairperson">
+        <h3>Shri. R.Radhakrishnan</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Board of Trustees Section -->
+  <section>
+    <h2>Board of Trustees Members</h2>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="images/ss5.png"Trustee 1">
+        <h3>Dr.V.Rangaraj</h3>
+      </div>
+      <div class="photo-card">
+        <img src="images/ss6.png" alt="Trustee 2">
+        <h3>Shri. M.Ananthasubramanian</h3>
+      </div>
+      <div class="photo-card">
+        <img src="images/ss7.png" alt="Trustee 3">
+        <h3>Shri. T.V.Krishnan</h3>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
